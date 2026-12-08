@@ -15,11 +15,8 @@
     "ExperienceParagraph": {
       "p1": "Uradno delujem kot <strong>Design inženir</strong> pri <a>@Sportradar</a>, da bolje razumem produkte in kjer je treba izboljšam uporabniško izkušnjo.",
       "p2": "V preteklosti sem deloval kot <strong>Product Designer</strong> in kot <strong>Tech Lead</strong> internega design sistema — postavljal sem UX in UI internim orodjem za vnašanje in obdelavo podatkov, zraven pa sem razvijal React UI knjižnico za različne teame.",
-      "p3Lead": "Moj največji dosežek je"
-    },
-    "sketchFlow": {
-      "label": "SketchFlow-AI",
-      "description": "Ogrodje lo-fi UX vzorcev za agentno prototipiranje."
+      "p3": "Trenutno delam na igri <game>Za govor!</game> — besedni igri za spodbujanje slovenščine in slovanske kulture.",
+      "p4": "Razvil pa sem tudi stranske projekte, kot sta <historian>world-historian</historian> (graf zgodovinskih dogodkov) in <sketchflow>SketchFlow-AI</sketchflow> (ogrodje lo-fi UX vzorcev za agentno prototipiranje)."
     },
     "downloadResume": "Prenesi življenjepis",
     "fileSize": "(1.9 MB .PDF)",

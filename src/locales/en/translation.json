@@ -16,11 +16,8 @@
     "ExperienceParagraph": {
       "p1": "Officially I work as a <strong>Design Engineer</strong> at <a>@Sportradar</a>, so I can better understand the products and improve the user experience where needed.",
       "p2": "In the past I have worked as a <strong>Product Designer</strong> and as <strong>Tech Lead</strong> of an internal Design System — shaping UX for internal tools and scaling a React component library across a large engineering organisation.",
-      "p3Lead": "My biggest achievement is"
-    },
-    "sketchFlow": {
-      "label": "SketchFlow-AI",
-      "description": "A low-fidelity UX patterns framework for agentic prototyping."
+      "p3": "I'm currently working on <game>Za govor!</game> — a word game that promotes the Slovenian language and Slavic culture.",
+      "p4": "I've also built side projects such as <historian>world-historian</historian> (a chart of historical events) and <sketchflow>SketchFlow-AI</sketchflow> (a low-fidelity UX patterns framework for agentic prototyping)."
     },
     "downloadResume": "Download Resume",
     "fileSize": "(1.9 MB .PDF)"
