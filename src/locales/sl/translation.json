@@ -30,8 +30,30 @@
     "education": "Izobrazba"
   },
   "work": {
-    "iframeTitle": "SketchFlow-AI predstavitvena stran",
-    "missingUrl": "URL za SketchFlow ni nastavljen. Nastavi VITE_SKETCHFLOW_URL."
+    "heading": "Projekti",
+    "liveSite": "Spletna stran",
+    "github": "GitHub",
+    "openLive": "{{name}}: odpri spletno stran (nov zavihek)",
+    "openRepo": "{{name}}: odpri repozitorij na GitHubu (nov zavihek)",
+    "stack": "Tehnologije",
+    "status": {
+      "inDevelopment": "V razvoju",
+      "sideProject": "Stranski projekt"
+    },
+    "projects": {
+      "zaGovor": {
+        "title": "Za govor!",
+        "description": "Besedna igra s prvinami igre vlog in junaki iz slovanske mitologije. Iz črk sestavljaš slovenske besede, rešuješ križanke in z zagovori premaguješ bitja iz slovenskega izročila na poti od Ptuja do Ljubljanskega gradu. Igra želi pokazati, kako bogata in igriva je slovenščina."
+      },
+      "worldHistorian": {
+        "title": "world-historian",
+        "description": "Interaktivni stenski graf svetovne zgodovine. Vsak stolpec je država v današnjih mejah, vsak blok pa državna tvorba, ki je obvladovala njeno ozemlje med letoma 3400 pr. n. št. in 2024. Izberi blok in preberi njegovo zgodbo v obliki kratkega časopisnega članka, v angleščini ali slovenščini."
+      },
+      "sketchflow": {
+        "title": "SketchFlow-AI",
+        "description": "Ogrodje lo-fi UX vzorcev za agentno prototipiranje: sivinska knjižnica komponent, dokumentirani UX tokovi in vzorci ter pravila za agente. Prikazano je na rekonstruiranih orodjih za operaterje, na primer na urejevalniku turnirskega pajka."
+      }
+    }
   },
   "cvContent": {
     "experience": {
