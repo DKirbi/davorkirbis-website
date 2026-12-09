@@ -1,6 +1,7 @@
 import zaGovorScreenshot from "@/assets/projects/za-govor.webp";
 import worldHistorianScreenshot from "@/assets/projects/world-historian.webp";
 import sketchflowScreenshot from "@/assets/projects/sketchflow-ai.webp";
+import type { SupportedLanguages } from "@/i18n";
 
 /** Keys under `work.projects.*` in the locale files. */
 export type ProjectId = "zaGovor" | "worldHistorian" | "sketchflow";
@@ -24,6 +25,12 @@ export interface Project {
    * target opens in the same appearance (SketchFlow showcase reads both).
    */
   forwardsAppearance?: boolean;
+  /**
+   * Query param the target reads its UI language from, and the site locales it
+   * understands. The visitor's locale is added only when it is in `locales`;
+   * otherwise the target falls back to its own detection.
+   */
+  languageParam?: { name: string; locales: readonly SupportedLanguages[] };
   /** Tech names — not translated. */
   stack: readonly string[];
 }
@@ -56,8 +63,10 @@ export const projects: readonly Project[] = [
     id: "worldHistorian",
     status: "sideProject",
     screenshot: worldHistorianScreenshot,
-    // No public deployment yet — the screenshot links to the repo.
+    liveUrl: "https://dkirbi.github.io/world-historian/",
     repoUrl: "https://github.com/DKirbi/world-historian",
+    // The timeline is written in English and Slovenian (`?lang=en|sl`).
+    languageParam: { name: "lang", locales: ["en", "sl"] },
     stack: ["React", "TypeScript", "D3", "Zustand"],
   },
   {
