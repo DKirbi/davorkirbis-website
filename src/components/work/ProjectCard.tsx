@@ -8,12 +8,27 @@ import { useColorScheme, type ColorScheme } from "@/lib/color-scheme";
 import { supportedLanguages, type SupportedLanguages } from "@/i18n";
 import type { Project } from "@/data/projects";
 
-/** Add the host's theme and locale so the target opens matching this site. */
-const withAppearance = (url: string, theme: ColorScheme, locale: SupportedLanguages): string => {
-  const next = new URL(url);
-  next.searchParams.set("theme", theme);
-  next.searchParams.set("locale", locale);
-  return next.toString();
+/**
+ * Live URL with the visitor's context attached: theme + locale for targets
+ * that share this site's appearance protocol, and the UI language for targets
+ * that read it from their own query param (only when they support it).
+ */
+const buildLiveHref = (
+  project: Project,
+  theme: ColorScheme,
+  locale: SupportedLanguages,
+): string | undefined => {
+  if (!project.liveUrl) return undefined;
+  const url = new URL(project.liveUrl);
+  if (project.forwardsAppearance) {
+    url.searchParams.set("theme", theme);
+    url.searchParams.set("locale", locale);
+  }
+  const { languageParam } = project;
+  if (languageParam?.locales.includes(locale)) {
+    url.searchParams.set(languageParam.name, locale);
+  }
+  return url.toString();
 };
 
 export interface ProjectCardProps {
@@ -40,10 +55,7 @@ export const ProjectCard: FC<ProjectCardProps> = ({ project }) => {
     : "en";
 
   const title = t(`work.projects.${project.id}.title`);
-  const liveHref =
-    project.liveUrl && project.forwardsAppearance
-      ? withAppearance(project.liveUrl, colorScheme, locale)
-      : project.liveUrl;
+  const liveHref = buildLiveHref(project, colorScheme, locale);
   const liveLabel = t("work.openLive", { name: title });
   const repoLabel = t("work.openRepo", { name: title });
 
