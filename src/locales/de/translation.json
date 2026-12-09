@@ -9,11 +9,11 @@
   "aboutMe": {
     "heading": {
       "foreword": "Ich bin <strong>Davor</strong> — ",
-      "role": "ein <strong>UX Engineer</strong>"
+      "role": "ein <strong>Design\u00a0Engineer</strong>"
     },
     "subheading": "Brücken zwischen Design und Entwicklung durch skalierbare Interfaces und Design Systems.",
     "ExperienceParagraph": {
-      "p1": "Offiziell arbeite ich als <strong>Design Engineer</strong> bei <a>@Sportradar</a>, um die Produkte besser zu verstehen und die User Experience dort zu verbessern, wo es nötig ist.",
+      "p1": "Offiziell arbeite ich als <strong>Software Engineer</strong> bei <a>@Sportradar</a>, um die Produkte besser zu verstehen und die User Experience dort zu verbessern, wo es nötig ist.",
       "p2": "Zuvor habe ich als <strong>Product Designer</strong> und als <strong>Tech Lead</strong> eines internen Design Systems gearbeitet — ich habe die UX interner Tools gestaltet und eine React-Komponentenbibliothek in einer großen Engineering-Organisation skaliert.",
       "p3": "Derzeit arbeite ich an <game>Za govor!</game> — einem Wortspiel zur Förderung der slowenischen Sprache und der slawischen Kultur.",
       "p4": "Außerdem habe ich Nebenprojekte wie <historian>world-historian</historian> (ein Diagramm historischer Ereignisse) und <sketchflow>SketchFlow-AI</sketchflow> (ein Low-Fidelity-UX-Patterns-Framework für agentisches Prototyping) entwickelt."
