@@ -9,18 +9,15 @@
   "aboutMe": {
     "heading": {
       "foreword": "I'm <strong>Davor</strong> — ",
-      "role": "a <strong>UX Engineer</strong>"
+      "role": "a <strong>Design\u00a0Engineer</strong>"
     },
     "subheading": "Bridging design and engineering through scalable interfaces and design systems.",
     "hobbies": "Outside of work, I enjoy photography — I shoot with a Sony Alpha 6000 and a growing collection of APS-C lenses. I also like bouldering, gaming, and these days I spend a lot of my free time exploring the world together with my partner and our two-year-old daughter.",
     "ExperienceParagraph": {
-      "p1": "Officially I work as a <strong>Full Stack Engineer</strong> at <a>@Sportradar</a>, so I can better understand the products and improve the user experience where needed.",
+      "p1": "Officially I work as a <strong>Senior Software Engineer</strong> at <a>@Sportradar</a>, so I can better understand the products and improve the user experience where needed.",
       "p2": "In the past I have worked as a <strong>Product Designer</strong> and as <strong>Tech Lead</strong> of an internal Design System — shaping UX for internal tools and scaling a React component library across a large engineering organisation.",
-      "p3Lead": "My biggest achievement is"
-    },
-    "sketchFlow": {
-      "label": "SketchFlow-AI",
-      "description": "A low-fidelity UX patterns framework for agentic prototyping."
+      "p3": "I'm currently working on <game>Za govor!</game> — a word game that promotes the Slovenian language and Slavic culture.",
+      "p4": "I've also built side projects such as <historian>world-historian</historian> (a chart of historical events) and <sketchflow>SketchFlow-AI</sketchflow> (a low-fidelity UX patterns framework for agentic prototyping)."
     },
     "downloadResume": "Download Resume",
     "fileSize": "(1.9 MB .PDF)"
