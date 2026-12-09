@@ -30,8 +30,30 @@
     "education": "Ausbildung"
   },
   "work": {
-    "iframeTitle": "SketchFlow-AI Showcase",
-    "missingUrl": "SketchFlow-URL ist nicht konfiguriert. Setze VITE_SKETCHFLOW_URL."
+    "heading": "Projekte",
+    "liveSite": "Live-Seite",
+    "github": "GitHub",
+    "openLive": "{{name}}: Live-Seite öffnen (neuer Tab)",
+    "openRepo": "{{name}}: Repository auf GitHub öffnen (neuer Tab)",
+    "stack": "Entwickelt mit",
+    "status": {
+      "inDevelopment": "In Entwicklung",
+      "sideProject": "Nebenprojekt"
+    },
+    "projects": {
+      "zaGovor": {
+        "title": "Za govor!",
+        "description": "Ein slowenisches Wortpuzzle-Rollenspiel mit Helden aus der slawischen Mythologie. Aus Buchstaben slowenische Wörter bilden, um anzugreifen, Kreuzworträtsel lösen, um Volkszaubersprüche zu sprechen, und quer durch Slowenien von Ptuj bis zur Burg von Ljubljana reisen. Das Spiel soll zeigen, wie reich und verspielt die slowenische Sprache ist."
+      },
+      "worldHistorian": {
+        "title": "world-historian",
+        "description": "Eine interaktive Wandkarte der Weltgeschichte. Jede Spalte ist ein Land in seinen heutigen Grenzen, jeder Block ein Staat, der zwischen 3400 v. Chr. und 2024 dessen Gebiet beherrschte. Ein Klick auf einen Block öffnet seine Geschichte als kurzen Zeitungsartikel, auf Englisch oder Slowenisch."
+      },
+      "sketchflow": {
+        "title": "SketchFlow-AI",
+        "description": "Ein Low-Fidelity-UX-Patterns-Framework für agentisches Prototyping: ein Graustufen-Komponentenkit, dokumentierte UX-Flows und -Patterns sowie Regeln für Agenten. Gezeigt wird es an nachgebauten Operator-Tools wie einem Turnierbaum-Editor."
+      }
+    }
   },
   "cvContent": {
     "experience": {

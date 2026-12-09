@@ -30,8 +30,30 @@
     "education": "Education"
   },
   "work": {
-    "iframeTitle": "SketchFlow-AI showcase",
-    "missingUrl": "SketchFlow URL is not configured. Set VITE_SKETCHFLOW_URL."
+    "heading": "Projects",
+    "liveSite": "Live site",
+    "github": "GitHub",
+    "openLive": "{{name}}: open the live site (new tab)",
+    "openRepo": "{{name}}: open the repository on GitHub (new tab)",
+    "stack": "Built with",
+    "status": {
+      "inDevelopment": "In development",
+      "sideProject": "Side project"
+    },
+    "projects": {
+      "zaGovor": {
+        "title": "Za govor!",
+        "description": "A Slovenian word-puzzle RPG with heroes from Slavic mythology. Chain letters into Slovenian words to attack, solve crosswords to speak folk charms, and travel across Slovenia from Ptuj to Ljubljana Castle. It's made to show how rich and playful the Slovenian language is."
+      },
+      "worldHistorian": {
+        "title": "world-historian",
+        "description": "An interactive wall chart of world history. Each column is a country within today's borders, and each block is a state that held its territory between 3400 BCE and 2024. Select a block to read its story as a short newspaper-style article, in English or Slovenian."
+      },
+      "sketchflow": {
+        "title": "SketchFlow-AI",
+        "description": "A low-fidelity UX patterns framework for agentic prototyping: a grayscale component kit, documented UX flows and patterns, and agent rules. It's demonstrated on reconstructed operator tools, such as a tournament bracket builder."
+      }
+    }
   },
   "cvContent": {
     "experience": {
